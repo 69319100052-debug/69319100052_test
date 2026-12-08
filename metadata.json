@@ -1,0 +1,6 @@
+{
+  "name": "StockPulse WMS",
+  "description": "ระบบจัดการสต็อกและคลังสินค้าแบบ Real-time พร้อมสแกน Barcode/QR Code สรุปรายงานรายเดือน และเข้าสู่ระบบด้วย Google",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
